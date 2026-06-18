@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About Us - Taste Haven</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#f8f8f8;
+    color:#333;
+    line-height:1.6;
+}
+
+/* Header */
+header{
+    background:#222;
+    color:white;
+    text-align:center;
+    padding:50px 20px;
+}
+
+header h1{
+    font-size:45px;
+    margin-bottom:10px;
+}
+
+header p{
+    font-size:18px;
+}
+
+/* Sections */
+section{
+    padding:60px 8%;
+}
+
+.section-title{
+    text-align:center;
+    margin-bottom:40px;
+}
+
+.section-title h2{
+    font-size:36px;
+    color:#ff8c00;
+}
+
+.section-title p{
+    color:#666;
+}
+
+/* Introduction */
+.intro{
+    display:flex;
+    flex-wrap:wrap;
+    align-items:center;
+    gap:40px;
+}
+
+.intro img{
+    flex:1;
+    min-width:300px;
+    width:100%;
+    border-radius:15px;
+}
+
+.intro-text{
+    flex:1;
+}
+
+/* Mission & Vision */
+.mv-container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+    gap:25px;
+}
+
+.mv-card{
+    background:white;
+    padding:30px;
+    border-radius:12px;
+    box-shadow:0 4px 10px rgba(0,0,0,0.1);
+}
+
+.mv-card h3{
+    color:#ff8c00;
+    margin-bottom:15px;
+}
+
+/* Team */
+.team-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+}
+
+.team-card{
+    background:white;
+    text-align:center;
+    border-radius:12px;
+    overflow:hidden;
+    box-shadow:0 4px 10px rgba(0,0,0,0.1);
+}
+
+.team-card img{
+    width:100%;
+    height:250px;
+    object-fit:cover;
+}
+
+.team-card h3{
+    margin-top:15px;
+}
+
+.team-card p{
+    color:#777;
+    padding-bottom:20px;
+}
+
+/* Gallery */
+.gallery{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+.gallery img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+    border-radius:12px;
+}
+
+/* Statistics */
+.stats{
+    background:#ff8c00;
+    color:white;
+}
+
+.stats-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+    gap:25px;
+    text-align:center;
+}
+
+.stat-box h2{
+    font-size:45px;
+}
+
+.stat-box p{
+    font-size:18px;
+}
+
+/* Footer */
+footer{
+    background:#222;
+    color:white;
+    text-align:center;
+    padding:25px;
+}
+
+@media(max-width:768px){
+    header h1{
+        font-size:35px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>About Taste Haven</h1>
+    <p>Serving unforgettable flavors with passion and excellence.</p>
+</header>
+
+<!-- Restaurant Introduction -->
+<section>
+    <div class="section-title">
+        <h2>Restaurant Introduction</h2>
+    </div>
+
+    <div class="intro">
+        <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800" alt="Restaurant">
+
+        <div class="intro-text">
+            <p>
+                Welcome to Taste Haven, where every meal is crafted with love,
+                fresh ingredients, and a commitment to quality. Our restaurant
+                offers a warm atmosphere and delicious dishes designed to bring
+                families and friends together.
+            </p>
+        </div>
+    </div>
+</section>
+
+<!-- Company Story -->
+<section>
+    <div class="section-title">
+        <h2>Our Story</h2>
+    </div>
+
+    <p style="max-width:900px; margin:auto; text-align:center;">
+        Founded in 2010, Taste Haven began as a small family-owned restaurant
+        with a dream of sharing authentic flavors and exceptional hospitality.
+        Over the years, we have grown into a trusted dining destination loved
+        by thousands of guests.
+    </p>
+</section>
+
+<!-- Mission & Vision -->
+<section>
+    <div class="section-title">
+        <h2>Mission & Vision</h2>
+    </div>
+
+    <div class="mv-container">
+
+        <div class="mv-card">
+            <h3>Our Mission</h3>
+            <p>
+                To deliver high-quality food and memorable dining experiences
+                through exceptional service and culinary excellence.
+            </p>
+        </div>
+
+        <div class="mv-card">
+            <h3>Our Vision</h3>
+            <p>
+                To become the most loved restaurant by continuously innovating
+                while preserving our passion for great food.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+<!-- Team -->
+<section>
+    <div class="section-title">
+        <h2>Meet Our Team</h2>
+    </div>
+
+    <div class="team-grid">
+
+        <div class="team-card">
+            <img src="https://images.unsplash.com/photo-1583394293214-28ded15ee548?w=500" alt="">
+            <h3>John Smith</h3>
+            <p>Executive Chef</p>
+        </div>
+
+        <div class="team-card">
+            <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?w=500" alt="">
+            <h3>Emily Davis</h3>
+            <p>Restaurant Manager</p>
+        </div>
+
+        <div class="team-card">
+            <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=500" alt="">
+            <h3>Michael Lee</h3>
+            <p>Head Chef</p>
+        </div>
+
+    </div>
+</section>
+
+<!-- Restaurant Images -->
+<section>
+    <div class="section-title">
+        <h2>Our Restaurant</h2>
+    </div>
+
+    <div class="gallery">
+        <img src="https://images.unsplash.com/photo-1552566626-52f8b828add9?w=600" alt="">
+        <img src="https://images.unsplash.com/photo-1514933651103-005eec06c04b?w=600" alt="">
+        <img src="https://images.unsplash.com/photo-1466978913421-dad2ebd01d17?w=600" alt="">
+        <img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?w=600" alt="">
+    </div>
+</section>
+
+<!-- Statistics -->
+<section class="stats">
+
+    <div class="section-title">
+        <h2 style="color:white;">Our Achievements</h2>
+    </div>
+
+    <div class="stats-grid">
+
+        <div class="stat-box">
+            <h2>16+</h2>
+            <p>Years of Service</p>
+        </div>
+
+        <div class="stat-box">
+            <h2>50K+</h2>
+            <p>Customers Served</p>
+        </div>
+
+        <div class="stat-box">
+            <h2>100+</h2>
+            <p>Menu Items</p>
+        </div>
+
+        <div class="stat-box">
+            <h2>25+</h2>
+            <p>Expert Team Members</p>
+        </div>
+
+    </div>
+
+</section>
+
+<footer>
+    <p>© 2026 Taste Haven Restaurant | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
